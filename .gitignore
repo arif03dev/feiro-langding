@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build folders
+dist/
+build/
+
+# Environment
+.env
+.env.*
+
+# Claude configuration
+.claude/
+.claude.json
+
+# VS Code
+.vscode/
+
+# Git configuration
+.gitconfig
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
