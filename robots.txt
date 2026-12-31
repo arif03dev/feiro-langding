@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://feiro.feiroojewels.workers.dev/sitemap.xml
